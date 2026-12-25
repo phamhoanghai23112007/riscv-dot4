@@ -1,0 +1,15 @@
+# model
+model/data/
+model/*.pt
+model/*.npz
+model/weights.h
+__pycache__/
+
+# simulation
+sim/build/
+sim/firmware.hex
+*.vcd
+
+# synthesis
+synth/reports/
+synth/*.lib
